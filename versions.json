@@ -2,35 +2,35 @@
   "format": 1,
   "mods": {
     "Dealer OS": {
-      "version": "1.4.0",
+      "version": "1.4.1",
       "nexus": "https://www.nexusmods.com/schedule1/mods/2884",
-      "fr": "Noms des produits partagés en multijoueur, icône compatible avec MyPhone, Discord de la communauté.",
-      "en": "Product names synced in multiplayer, phone icon works with MyPhone, community Discord."
+      "fr": "Compatible avec Schedule I 0.4.9 (multijoueur, noms des personnages, renommer un produit).",
+      "en": "Works with Schedule I 0.4.9 (multiplayer, character names, product renaming)."
     },
     "StorageReach": {
-      "version": "1.2.3",
+      "version": "1.2.4",
       "nexus": "https://www.nexusmods.com/schedule1/mods/2882",
-      "fr": "Lien vers le Discord de la communauté Schedule I - FR. Rien ne change en jeu.",
-      "en": "Link to the Schedule I - FR community Discord. No gameplay change."
+      "fr": "Compatible avec Schedule I 0.4.9.",
+      "en": "Works with Schedule I 0.4.9."
     },
     "GrowLightColors": {
-      "version": "1.9.2",
+      "version": "1.9.3",
       "nexus": "https://www.nexusmods.com/schedule1/mods/2883",
-      "fr": "Lien vers le Discord de la communauté Schedule I - FR (bouton dans l'appli Lumières). Rien ne change pour les lumières.",
-      "en": "Link to the Schedule I - FR community Discord (button in the Lights app). No change to the lights."
+      "fr": "Compatible avec Schedule I 0.4.9 (viser les lampes, joueurs autorisés).",
+      "en": "Works with Schedule I 0.4.9 (lamp aiming, allowed players)."
     },
     "GraffitiStencils": {
       "name": "Pochoirs (GraffitiStencils)",
-      "version": "1.5.2",
+      "version": "1.5.3",
       "nexus": "https://www.nexusmods.com/schedule1/mods/2886",
-      "fr": "Lien vers le Discord de la communauté Schedule I - FR (bouton dans le panneau des pochoirs). Rien ne change pour les pochoirs.",
-      "en": "Link to the Schedule I - FR community Discord (button in the stencil panel). No change to the stencils."
+      "fr": "Compatible avec Schedule I 0.4.9 (joueurs autorisés en multijoueur).",
+      "en": "Works with Schedule I 0.4.9 (allowed players in multiplayer)."
     },
     "HylandChat": {
-      "version": "1.2.1",
+      "version": "1.2.2",
       "nexus": "https://www.nexusmods.com/schedule1/mods/2938",
-      "fr": "Lien vers le Discord de la communauté Schedule I - FR (Réglages → Données). Rien ne change dans le chat.",
-      "en": "Link to the Schedule I - FR community Discord (Settings → Data). No change to the chat."
+      "fr": "Compatible avec Schedule I 0.4.9 (réglages de la partie, noms des personnages).",
+      "en": "Works with Schedule I 0.4.9 (game settings, character names)."
     }
   },
   "discord": "https://discord.gg/schedule-i-fr"
